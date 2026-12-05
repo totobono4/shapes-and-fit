@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://boxxbw8jgne0e"]
+
+[ext_resource type="Script" uid="uid://n4uaa1pjgakm" path="res://gdscript/line_point.gd" id="1_8enun"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4ua50"]
+resource_local_to_scene = true
+
+[node name="LinePoint" type="Node3D" unique_id=1555302545 node_paths=PackedStringArray("mesh_instance_3d")]
+script = ExtResource("1_8enun")
+mesh_instance_3d = NodePath("MeshInstance3D")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1026824910]
+mesh = SubResource("ImmediateMesh_4ua50")

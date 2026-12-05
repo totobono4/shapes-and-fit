@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dhljm0e6bync0"]
+
+[ext_resource type="Script" uid="uid://bkqhvq2xqyi2o" path="res://gdscript/player.gd" id="1_dqkch"]
+[ext_resource type="PackedScene" uid="uid://b5d5shnsd7loa" path="res://assets/shapes/ring.fbx" id="1_qhqgy"]
+[ext_resource type="PackedScene" uid="uid://crsib6uksvxu6" path="res://assets/shapes/square.fbx" id="2_dqkch"]
+[ext_resource type="PackedScene" uid="uid://bvle6v3s3c2bl" path="res://assets/shapes/triangle.fbx" id="3_qlg0r"]
+
+[node name="Player" type="Node3D" unique_id=1076154008]
+script = ExtResource("1_dqkch")
+
+[node name="transformer" type="Node3D" parent="." unique_id=482297511]
+
+[node name="ring" parent="transformer" unique_id=676392283 instance=ExtResource("1_qhqgy")]
+
+[node name="square" parent="transformer" unique_id=463985878 instance=ExtResource("2_dqkch")]
+
+[node name="triangle" parent="transformer" unique_id=654582165 instance=ExtResource("3_qlg0r")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=900825579]
+transform = Transform3D(-0.9659258, 0.066987306, -0.25000003, 0, 0.9659258, 0.25881904, 0.25881907, 0.25, -0.93301266, -1, 1, -3)

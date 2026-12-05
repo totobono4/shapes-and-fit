@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b1ajgha6nn88a"]
+
+[ext_resource type="PackedScene" uid="uid://dv1q8ei0ljrpe" path="res://scenes/line.tscn" id="1_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://dhljm0e6bync0" path="res://scenes/player.tscn" id="2_lnu2h"]
+
+[node name="Game" type="Node3D" unique_id=1259622165]
+
+[node name="Line" parent="." unique_id=970054588 node_paths=PackedStringArray("player") instance=ExtResource("1_yqjtg")]
+player = NodePath("../Player")
+
+[node name="Player" parent="." unique_id=1076154008 instance=ExtResource("2_lnu2h")]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=122431755]
+transform = Transform3D(-0.8660253, 0.24999997, -0.43301287, -5.861255e-08, 0.8660254, 0.49999997, 0.5000001, 0.43301272, -0.74999994, 0, 0, 0)
