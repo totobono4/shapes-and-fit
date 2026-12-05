@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://boxxbw8jgne0e"]
 
 [ext_resource type="Script" uid="uid://n4uaa1pjgakm" path="res://gdscript/line_point.gd" id="1_8enun"]
-[ext_resource type="Material" uid="uid://myopqxv4hla8" path="res://assets/materials/test.tres" id="2_4ua50"]
+[ext_resource type="Material" uid="uid://dfu812evlu7fo" path="res://assets/materials/line.tres" id="2_4ua50"]
 
 [sub_resource type="ImmediateMesh" id="ImmediateMesh_4ua50"]
 resource_local_to_scene = true
