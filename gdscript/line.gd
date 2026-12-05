@@ -7,6 +7,7 @@ var line_point : PackedScene = preload("res://scenes/linepoint.tscn")
 @export var LINE_LENGTH = .3
 @export var MAX_POSITION_RADIUS = 1.
 @export var SPEED = 4.
+@export var LINE_DISTANCE = 5.
 
 var line_progress = 1.
 var line_points : Array[Node3D]
@@ -18,7 +19,7 @@ func _ready() -> void:
 	player.speed = SPEED
 
 func _process(_delta: float) -> void:
-	while line_progress < player.position.z + 5:
+	while line_progress < player.position.z + LINE_DISTANCE:
 		var new_line_point : Node3D = line_point.instantiate()
 		new_line_point.position.z = line_progress
 		add_child(new_line_point)

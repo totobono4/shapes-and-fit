@@ -8,6 +8,7 @@
 
 [node name="Line" parent="." unique_id=970054588 node_paths=PackedStringArray("player") instance=ExtResource("1_yqjtg")]
 player = NodePath("../Player")
+LINE_DISTANCE = 100.0
 
 [node name="Player" parent="." unique_id=1076154008 instance=ExtResource("2_lnu2h")]
 
