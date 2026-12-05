@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bo481bvrygi6u"]
+
+[ext_resource type="PackedScene" uid="uid://w23j0cw8cvlq" path="res://assets/shapes/circle.fbx" id="1_tj7no"]
+[ext_resource type="Material" uid="uid://fuqb0lj5qtds" path="res://assets/materials/circle.tres" id="2_d7bxt"]
+
+[node name="circle" unique_id=1681864615 instance=ExtResource("1_tj7no")]
+
+[node name="circle" parent="." index="0" unique_id=1821502139]
+material_override = ExtResource("2_d7bxt")

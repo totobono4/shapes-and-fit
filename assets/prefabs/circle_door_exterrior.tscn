@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dkcijrawht70s"]
+
+[ext_resource type="PackedScene" uid="uid://n3shdjcw3hmm" path="res://assets/shapes/circleDoorExterrior.fbx" id="1_yug1p"]
+[ext_resource type="Material" uid="uid://fuqb0lj5qtds" path="res://assets/materials/circle.tres" id="2_yqois"]
+
+[node name="circleDoorExterrior" unique_id=197038207 instance=ExtResource("1_yug1p")]
+
+[node name="circleDoorExterrior" parent="." index="0" unique_id=508619763]
+material_override = ExtResource("2_yqois")
