@@ -35,7 +35,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7511573, 2, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.286065, 2, 0)
 
 [node name="triangleDoorExterrior" parent="." unique_id=1108466342 instance=ExtResource("8_lb804")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.097315, 2, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.816525, 2, 0)
 
 [node name="triangleDoorInterrior" parent="." unique_id=1843043825 instance=ExtResource("9_fj1p5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.164621, 2, 0)
