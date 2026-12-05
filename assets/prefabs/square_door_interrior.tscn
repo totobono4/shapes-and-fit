@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cmv4j10uamvku"]
+
+[ext_resource type="PackedScene" uid="uid://baakhk86r47i0" path="res://assets/shapes/squareDoorInterrior.fbx" id="1_ngc8c"]
+[ext_resource type="Material" uid="uid://caepv6osiyc5j" path="res://assets/materials/square.tres" id="2_wdrkf"]
+
+[node name="squareDoorInterrior" unique_id=1949094329 instance=ExtResource("1_ngc8c")]
+
+[node name="squareDoorInterrior" parent="." index="0" unique_id=1105661442]
+material_override = ExtResource("2_wdrkf")

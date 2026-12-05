@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dxm144pues40a"]
+
+[ext_resource type="PackedScene" uid="uid://crsib6uksvxu6" path="res://assets/shapes/square.fbx" id="1_67ivr"]
+[ext_resource type="Material" uid="uid://caepv6osiyc5j" path="res://assets/materials/square.tres" id="2_lk4ko"]
+
+[node name="square" unique_id=2120321423 instance=ExtResource("1_67ivr")]
+
+[node name="square" parent="." index="0" unique_id=1985025653]
+material_override = ExtResource("2_lk4ko")

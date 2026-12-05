@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://dga4np75hp8qo"]
+
+[ext_resource type="PackedScene" uid="uid://bo481bvrygi6u" path="res://assets/prefabs/circle.tscn" id="1_gkppe"]
+[ext_resource type="PackedScene" uid="uid://dkcijrawht70s" path="res://assets/prefabs/circle_door_exterrior.tscn" id="2_rpaqw"]
+[ext_resource type="PackedScene" uid="uid://bs6xlf4ob81bp" path="res://assets/prefabs/circle_door_interrior.tscn" id="3_yf0ng"]
+[ext_resource type="PackedScene" uid="uid://dxm144pues40a" path="res://assets/prefabs/square.tscn" id="4_u7u4q"]
+[ext_resource type="PackedScene" uid="uid://crm6pyc7dtq1r" path="res://assets/prefabs/square_door_exterrior.tscn" id="5_rudby"]
+[ext_resource type="PackedScene" uid="uid://cmv4j10uamvku" path="res://assets/prefabs/square_door_interrior.tscn" id="6_n8yxc"]
+[ext_resource type="PackedScene" uid="uid://cdqiuvjbe8jht" path="res://assets/prefabs/triangle.tscn" id="7_1jiap"]
+[ext_resource type="PackedScene" uid="uid://dvqjqha5stjjq" path="res://assets/prefabs/triangle_door_exterrior.tscn" id="8_lb804"]
+[ext_resource type="PackedScene" uid="uid://drdv6se8b1vwf" path="res://assets/prefabs/triangle_door_interrior.tscn" id="9_fj1p5"]
+
+[node name="testMap" type="Node3D" unique_id=1160982373]
+
+[node name="circle" parent="." unique_id=1681864615 instance=ExtResource("1_gkppe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.359051, 2, 0)
+
+[node name="circleDoorExterrior" parent="." unique_id=197038207 instance=ExtResource("2_rpaqw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.1204805, 2, 0)
+
+[node name="circleDoorInterrior" parent="." unique_id=462931280 instance=ExtResource("3_yf0ng")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.3179455, 2, 0)
+
+[node name="square" parent="." unique_id=2120321423 instance=ExtResource("4_u7u4q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7277317, 2, 0)
+
+[node name="squareDoorExterrior" parent="." unique_id=1742113455 instance=ExtResource("5_rudby")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7508283, 2, 0)
+
+[node name="squareDoorInterrior" parent="." unique_id=1949094329 instance=ExtResource("6_n8yxc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7511573, 2, 0)
+
+[node name="triangle" parent="." unique_id=139222115 instance=ExtResource("7_1jiap")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.286065, 2, 0)
+
+[node name="triangleDoorExterrior" parent="." unique_id=1108466342 instance=ExtResource("8_lb804")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.097315, 2, 0)
+
+[node name="triangleDoorInterrior" parent="." unique_id=1843043825 instance=ExtResource("9_fj1p5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.164621, 2, 0)

@@ -1,0 +1,8 @@
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://cftsxcsy8mu24"]
+
+[resource]
+transparency = 1
+albedo_color = Color(0.79746515, 0.0009468281, 0.8678453, 1)
+emission_enabled = true
+emission = Color(1, 0, 0, 1)
+emission_energy_multiplier = 16.0

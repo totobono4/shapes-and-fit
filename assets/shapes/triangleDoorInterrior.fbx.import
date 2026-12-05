@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://b5d5shnsd7loa"
-path="res://.godot/imported/ring.fbx-0222e18ea9b42cac98c0d5383ad4a2db.scn"
+uid="uid://b2dthbgu683to"
+path="res://.godot/imported/triangleDoorInterrior.fbx-1b02833ea76773e2cfa974e25f0a0f32.scn"
 
 [deps]
 
-source_file="res://assets/shapes/ring.fbx"
-dest_files=["res://.godot/imported/ring.fbx-0222e18ea9b42cac98c0d5383ad4a2db.scn"]
+source_file="res://assets/shapes/triangleDoorInterrior.fbx"
+dest_files=["res://.godot/imported/triangleDoorInterrior.fbx-1b02833ea76773e2cfa974e25f0a0f32.scn"]
 
 [params]
 

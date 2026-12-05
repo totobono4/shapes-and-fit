@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://drdv6se8b1vwf"]
+
+[ext_resource type="PackedScene" uid="uid://b2dthbgu683to" path="res://assets/shapes/triangleDoorInterrior.fbx" id="1_0vejh"]
+[ext_resource type="Material" uid="uid://cftsxcsy8mu24" path="res://assets/materials/triangle.tres" id="2_xem4w"]
+
+[node name="triangleDoorInterrior" unique_id=1843043825 instance=ExtResource("1_0vejh")]
+
+[node name="triangleDoorInterrior" parent="." index="0" unique_id=234082366]
+material_override = ExtResource("2_xem4w")
