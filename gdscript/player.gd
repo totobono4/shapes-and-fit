@@ -1,7 +1,6 @@
 extends Node3D
 
-func _ready() -> void:
-	pass
+var speed
 
 func _process(delta: float) -> void:
-	position.z += 1 * delta
+	position.z += speed * delta
