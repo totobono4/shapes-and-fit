@@ -1,0 +1,14 @@
+[gd_resource type="Environment" format=3 uid="uid://bblm7cp0o3d6w"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8qb63"]
+
+[sub_resource type="Sky" id="Sky_c6bir"]
+sky_material = SubResource("ProceduralSkyMaterial_8qb63")
+radiance_size = 2
+
+[resource]
+background_mode = 1
+sky = SubResource("Sky_c6bir")
+ambient_light_source = 3
+ambient_light_color = Color(1, 1, 1, 1)
+reflected_light_source = 2
