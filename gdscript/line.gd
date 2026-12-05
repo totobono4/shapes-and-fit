@@ -5,7 +5,7 @@ var line_point : PackedScene = preload("res://scenes/linepoint.tscn")
 
 var line_progress = 1
 var line_points : Array[Node3D]
-var last_position = {x = 0, y = 0}
+var last_position = Vector2.ZERO
 
 func _ready() -> void:
 	pass
@@ -15,7 +15,7 @@ func _process(_delta: float) -> void:
 		var new_line_point : Node3D = line_point.instantiate()
 		new_line_point.position.z = line_progress
 		add_child(new_line_point)
-		var new_position = {x = randf_range(-1.,1.), y = randf_range(-1.,1.)}
+		var new_position = Vector2(randf_range(-1.,1.), randf_range(-1.,1.)).normalized()
 		new_line_point.draw(last_position,new_position)
 		last_position = new_position
 		line_progress += 1

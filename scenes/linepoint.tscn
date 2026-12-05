@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://boxxbw8jgne0e"]
 
 [ext_resource type="Script" uid="uid://n4uaa1pjgakm" path="res://gdscript/line_point.gd" id="1_8enun"]
+[ext_resource type="Material" uid="uid://myopqxv4hla8" path="res://assets/materials/test.tres" id="2_4ua50"]
 
 [sub_resource type="ImmediateMesh" id="ImmediateMesh_4ua50"]
 resource_local_to_scene = true
@@ -10,4 +11,5 @@ script = ExtResource("1_8enun")
 mesh_instance_3d = NodePath("MeshInstance3D")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1026824910]
+material_override = ExtResource("2_4ua50")
 mesh = SubResource("ImmediateMesh_4ua50")
