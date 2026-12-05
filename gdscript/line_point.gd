@@ -5,7 +5,15 @@ extends Node3D
 func draw(start, end):
 	var mesh = mesh_instance_3d.mesh
 	
-	mesh.surface_begin(Mesh.PRIMITIVE_LINES)
-	mesh.surface_add_vertex(Vector3(start.x, start.y, 0))
-	mesh.surface_add_vertex(Vector3(end.x, end.y, 1))
+	mesh.surface_begin(Mesh.PRIMITIVE_TRIANGLE_STRIP)
+	mesh.surface_add_vertex(Vector3(start.x+.1, start.y, 0))
+	mesh.surface_add_vertex(Vector3(end.x+.1, end.y, 1))
+	mesh.surface_add_vertex(Vector3(start.x, start.y+.1, 0))
+	mesh.surface_add_vertex(Vector3(end.x, end.y+.1, 1))
+	mesh.surface_add_vertex(Vector3(start.x-.1, start.y, 0))
+	mesh.surface_add_vertex(Vector3(end.x-.1, end.y, 1))
+	mesh.surface_add_vertex(Vector3(start.x, start.y-.1, 0))
+	mesh.surface_add_vertex(Vector3(end.x, end.y-.1, 1))
+	mesh.surface_add_vertex(Vector3(start.x+.1, start.y, 0))
+	mesh.surface_add_vertex(Vector3(end.x+.1, end.y, 1))
 	mesh.surface_end()
