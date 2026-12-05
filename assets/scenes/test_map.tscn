@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://cdqiuvjbe8jht" path="res://assets/prefabs/triangle.tscn" id="7_1jiap"]
 [ext_resource type="PackedScene" uid="uid://dvqjqha5stjjq" path="res://assets/prefabs/triangle_door_exterrior.tscn" id="8_lb804"]
 [ext_resource type="PackedScene" uid="uid://drdv6se8b1vwf" path="res://assets/prefabs/triangle_door_interrior.tscn" id="9_fj1p5"]
+[ext_resource type="Environment" uid="uid://bblm7cp0o3d6w" path="res://assets/materials/environment.tres" id="10_rpaqw"]
 
 [node name="testMap" type="Node3D" unique_id=1160982373]
 
@@ -38,3 +39,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.097315, 2, 0)
 
 [node name="triangleDoorInterrior" parent="." unique_id=1843043825 instance=ExtResource("9_fj1p5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.164621, 2, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=440641260]
+environment = ExtResource("10_rpaqw")

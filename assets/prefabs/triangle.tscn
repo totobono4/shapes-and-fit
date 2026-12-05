@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://cdqiuvjbe8jht"]
 
 [ext_resource type="PackedScene" uid="uid://bvle6v3s3c2bl" path="res://assets/shapes/triangle.fbx" id="1_lrh0t"]
-[ext_resource type="Material" uid="uid://myopqxv4hla8" path="res://assets/materials/test.tres" id="2_w8w8l"]
+[ext_resource type="Material" uid="uid://cftsxcsy8mu24" path="res://assets/materials/triangle.tres" id="2_lrh0t"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xsr0t"]
 
@@ -38,5 +38,5 @@ shadow_mesh = SubResource("ArrayMesh_53be1")
 [node name="triangle" unique_id=139222115 instance=ExtResource("1_lrh0t")]
 
 [node name="triangle" parent="." index="0" unique_id=700315063]
-material_override = ExtResource("2_w8w8l")
+material_override = ExtResource("2_lrh0t")
 mesh = SubResource("ArrayMesh_ds33f")

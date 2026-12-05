@@ -1,3 +1,4 @@
 [gd_resource type="ORMMaterial3D" format=3 uid="uid://caepv6osiyc5j"]
 
 [resource]
+albedo_color = Color(0, 0.8170666, 0.3021292, 1)
