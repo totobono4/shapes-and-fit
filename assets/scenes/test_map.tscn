@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://dvqjqha5stjjq" path="res://assets/prefabs/triangle_door_exterrior.tscn" id="8_lb804"]
 [ext_resource type="PackedScene" uid="uid://drdv6se8b1vwf" path="res://assets/prefabs/triangle_door_interrior.tscn" id="9_fj1p5"]
 [ext_resource type="PackedScene" uid="uid://nyubmy2uo1xv" path="res://assets/materials/world_environment.tscn" id="10_rpaqw"]
+[ext_resource type="PackedScene" uid="uid://dqvd0yflko2p8" path="res://assets/prefabs/palm_tree.tscn" id="11_yf0ng"]
 
 [node name="testMap" type="Node3D" unique_id=1160982373]
 
@@ -41,3 +42,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.816525, 2, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.164621, 2, 0)
 
 [node name="WorldEnvironment" parent="." unique_id=2098993490 instance=ExtResource("10_rpaqw")]
+
+[node name="palmTree" parent="." unique_id=1999747275 instance=ExtResource("11_yf0ng")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.98043, 0, 0.06236458)

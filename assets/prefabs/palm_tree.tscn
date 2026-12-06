@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://dqvd0yflko2p8"]
 
 [ext_resource type="PackedScene" uid="uid://d7kxcc28aj5u" path="res://assets/shapes/palmTree.fbx" id="1_ma13x"]
+[ext_resource type="Material" uid="uid://ccuu563ailv0f" path="res://assets/materials/leaf.tres" id="2_8g7pq"]
+[ext_resource type="Material" uid="uid://b48f5s2wa0kmg" path="res://assets/materials/tron.tres" id="3_7ljvi"]
 
 [node name="palmTree" unique_id=1999747275 instance=ExtResource("1_ma13x")]
 
-[node name="palmTRee" parent="." index="0" unique_id=1277628986]
-transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.484602, -1.3490806, 1.0297742)
+[node name="palmTRee" parent="." index="0" unique_id=1248805105]
+surface_material_override/0 = ExtResource("2_8g7pq")
+surface_material_override/1 = ExtResource("3_7ljvi")
