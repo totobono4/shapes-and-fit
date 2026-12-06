@@ -42,28 +42,20 @@ func _process(delta: float) -> void:
 		door_pass.play()
 
 func _on_input_manager_moved(velocity) -> void:
-	if end:
-		return
 	transformer.position.x += velocity.x * VELOCITY_FACTOR
 	transformer.position.y += velocity.y * VELOCITY_FACTOR
 
 func _on_input_manager_circled() -> void:
-	if end:
-		return
 	disable_forms()
 	circle.visible = true
 	circle_collision_shape_3d.disabled = false
 
 func _on_input_manager_squared() -> void:
-	if end:
-		return
 	disable_forms()
 	square.visible = true
 	square_collision_shape_3d.disabled = false
 
 func _on_input_manager_triangled() -> void:
-	if end:
-		return
 	disable_forms()
 	triangle.visible = true
 	triangle_collision_shape_3d.disabled = false
@@ -77,8 +69,6 @@ func disable_forms():
 	triangle_collision_shape_3d.disabled = true
 
 func _on_input_manager_rotated(rotation) -> void:
-	if end:
-		return
 	transformer.rotate(Vector3.FORWARD, rotation  * PI / 180. * ROTATION_SPEED)
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
