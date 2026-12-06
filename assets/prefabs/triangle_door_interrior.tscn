@@ -14,7 +14,7 @@ size = Vector3(0.13989258, 1.2132568, 0.1977539)
 
 [node name="triangleDoorInterrior" unique_id=1843043825 instance=ExtResource("1_0vejh")]
 
-[node name="triangleDoorInterrior" parent="." index="0" unique_id=1188031995]
+[node name="triangleDoorInterrior" parent="." index="0" unique_id=234082366]
 material_override = ExtResource("2_xem4w")
 
 [node name="triangleDoorArea3D" type="Area3D" parent="triangleDoorInterrior" index="0" unique_id=583358253]

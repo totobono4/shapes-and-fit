@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://cdqiuvjbe8jht"]
 
 [ext_resource type="PackedScene" uid="uid://bvle6v3s3c2bl" path="res://assets/shapes/triangle.fbx" id="1_lrh0t"]
-[ext_resource type="Material" uid="uid://cftsxcsy8mu24" path="res://assets/materials/triangle.tres" id="2_lrh0t"]
+[ext_resource type="Material" uid="uid://ldolryqgjy4y" path="res://assets/materials/PLAYER.tres" id="2_lrh0t"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xsr0t"]
 
@@ -40,7 +40,7 @@ data = PackedVector3Array(0, 1, -0.099999994, 0, 1, 0.099999994, -0.866, -0.5, 0
 
 [node name="triangle" unique_id=139222115 instance=ExtResource("1_lrh0t")]
 
-[node name="triangle" parent="." index="0" unique_id=337306495]
+[node name="triangle" parent="." index="0" unique_id=700315063]
 material_override = ExtResource("2_lrh0t")
 mesh = SubResource("ArrayMesh_ds33f")
 
