@@ -52,4 +52,4 @@ func _on_input_manager_rotated(rotation) -> void:
 	transformer.rotate(Vector3.FORWARD, rotation  * PI / 180. * ROTATION_SPEED)
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
-	print(area)
+	get_tree().reload_current_scene()
