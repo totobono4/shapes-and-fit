@@ -17,8 +17,8 @@ mesh_instance_3d = NodePath("MeshInstance3D")
 material_override = ExtResource("2_4ua50")
 mesh = SubResource("ImmediateMesh_4ua50")
 
-[node name="Area3D" type="Area3D" parent="." unique_id=1942666390]
+[node name="lineArea3D" type="Area3D" parent="." unique_id=1942666390]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1974300394]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="lineArea3D" unique_id=1974300394]
 transform = Transform3D(0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0, 1, 0.0003751954, 0.0008555008, 0.17974854)
 shape = SubResource("BoxShape3D_vly4d")

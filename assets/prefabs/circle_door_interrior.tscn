@@ -12,8 +12,8 @@ radius = 0.79296875
 [node name="circleDoorInterrior" parent="." index="0" unique_id=820936104]
 material_override = ExtResource("2_3fape")
 
-[node name="Area3D" type="Area3D" parent="circleDoorInterrior" index="0" unique_id=1290417685]
+[node name="circleDoorArea3D" type="Area3D" parent="circleDoorInterrior" index="0" unique_id=1290417685]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="circleDoorInterrior/Area3D" index="0" unique_id=1694514191]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="circleDoorInterrior/circleDoorArea3D" index="0" unique_id=1694514191]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -8.5373486e-11, -0.001953125)
 shape = SubResource("CylinderShape3D_dqkch")
