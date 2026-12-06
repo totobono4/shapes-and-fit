@@ -31,6 +31,7 @@ func _process(_delta: float) -> void:
 			door.rotate(Vector3.FORWARD, randi_range(0,36) * 10 * PI / 180.)
 			add_child(door)
 			last_door_position = line_progress
+			player.doors.append(line_progress)
 		var new_line_point : Node3D = line_point.instantiate()
 		new_line_point.position.z = line_progress
 		add_child(new_line_point)
