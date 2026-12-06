@@ -2,17 +2,40 @@
 
 [ext_resource type="PackedScene" uid="uid://baakhk86r47i0" path="res://assets/shapes/squareDoorInterrior.fbx" id="1_ngc8c"]
 [ext_resource type="Material" uid="uid://caepv6osiyc5j" path="res://assets/materials/square.tres" id="2_wdrkf"]
+[ext_resource type="PackedScene" uid="uid://crm6pyc7dtq1r" path="res://assets/prefabs/square_door_exterrior.tscn" id="3_wdrkf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vly4d"]
 size = Vector3(19.892197, 161.8634, 160.75635)
 
 [node name="squareDoorInterrior" unique_id=1949094329 instance=ExtResource("1_ngc8c")]
 
-[node name="squareDoorInterrior" parent="." index="0" unique_id=1897231561]
+[node name="squareDoorInterrior" parent="." index="0" unique_id=1105661442]
 material_override = ExtResource("2_wdrkf")
 
 [node name="Area3D" type="Area3D" parent="squareDoorInterrior" index="0" unique_id=1960512166]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="squareDoorInterrior/Area3D" index="0" unique_id=1219581632]
-transform = Transform3D(1, 0, 0, 0, 1, 5.3290705e-15, 0, 0, 1, 0.5288315, -0.8396624, -0.66796887)
+transform = Transform3D(1, 0, 0, 0, 1, 5.3290705e-15, 0, 0, 1, 0.5288315, -0.8396623, -0.66796887)
+shape = SubResource("BoxShape3D_vly4d")
+
+[node name="squareDoorExterrior" parent="." index="1" unique_id=1742113455 instance=ExtResource("3_wdrkf")]
+transform = Transform3D(2.4, 0, 0, 0, 2.4, 0, 0, 0, 2.4, 0, 0, 0)
+
+[node name="Area3D2" type="Area3D" parent="squareDoorExterrior" index="1" unique_id=1700775788]
+transform = Transform3D(5.9604643e-10, -0.01, -2.9802322e-10, 2.9802322e-10, 0, 0.01, -0.01, -2.9802322e-10, 5.9604643e-10, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="squareDoorExterrior/Area3D2" index="0" unique_id=944219003]
+transform = Transform3D(1, 0, 0, 0, 1, 5.3290705e-15, 0, 0, 1, 0.52882606, 181.43628, -0.66796887)
+shape = SubResource("BoxShape3D_vly4d")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="squareDoorExterrior/Area3D2" index="1" unique_id=2119783085]
+transform = Transform3D(1, 0, 0, 0, 1, 5.3290705e-15, 0, 0, 1, -0.52898914, -181.38367, -0.668)
+shape = SubResource("BoxShape3D_vly4d")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="squareDoorExterrior/Area3D2" index="2" unique_id=1855263481]
+transform = Transform3D(1, 0, 0, 0, 1, 5.3290705e-15, 0, 0, 1, -9.094947e-13, -0.465, -179.525)
+shape = SubResource("BoxShape3D_vly4d")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="squareDoorExterrior/Area3D2" index="3" unique_id=391328241]
+transform = Transform3D(1, 0, 0, 0, 1, 5.3290705e-15, 0, 0, 1, 2.145371e-05, -0.46501073, 180.4086)
 shape = SubResource("BoxShape3D_vly4d")

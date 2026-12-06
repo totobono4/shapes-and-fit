@@ -2,6 +2,10 @@
 
 [ext_resource type="PackedScene" uid="uid://163cxva6mmhs" path="res://assets/shapes/circleDoorInterrior.fbx" id="1_0y3vv"]
 [ext_resource type="Material" uid="uid://fuqb0lj5qtds" path="res://assets/materials/circle.tres" id="2_3fape"]
+[ext_resource type="PackedScene" uid="uid://dkcijrawht70s" path="res://assets/prefabs/circle_door_exterrior.tscn" id="2_i7vhs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1, 0.26293945, 1)
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_dqkch"]
 height = 0.19335938
@@ -9,8 +13,37 @@ radius = 0.79296875
 
 [node name="circleDoorInterrior" unique_id=462931280 instance=ExtResource("1_0y3vv")]
 
-[node name="circleDoorInterrior" parent="." index="0" unique_id=820936104]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+[node name="circleDoorExterrior" parent="." index="0" unique_id=197038207 instance=ExtResource("2_i7vhs")]
+transform = Transform3D(2.4, 0, 0, 0, 2.4, 0, 0, 0, 2.4, 0, 0, 0)
+
+[node name="circleDoorArea3D" type="Area3D" parent="circleDoorExterrior" index="1" unique_id=1831663229]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="circleDoorExterrior/circleDoorArea3D" index="0" unique_id=1110712815]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.5575703, 1.7875146e-09, 0.040893555)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="circleDoorExterrior/circleDoorArea3D" index="1" unique_id=503416965]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.558, 0, -0.002)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="circleDoorExterrior/circleDoorArea3D" index="2" unique_id=1531828812]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 1.558, -0.002)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="circleDoorExterrior/circleDoorArea3D" index="3" unique_id=1096179773]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -1.558, -0.002)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="circleDoorExterrior/circleDoorArea3D" index="4" unique_id=1246905793]
+transform = Transform3D(0.85644895, -2.2565208e-08, 0.5162318, -0.5162318, -3.743657e-08, 0.85644895, 0, -1, -4.371139e-08, 1.3569393, -0.74819934, -0.002)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="circleDoorExterrior/circleDoorArea3D" index="5" unique_id=187237823]
+transform = Transform3D(0.85644895, -2.2565208e-08, 0.5162318, -0.5162318, -3.743657e-08, 0.85644895, 0, -1, -4.371139e-08, -1.357, 0.748, -0.002)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="circleDoorInterrior" parent="." index="1" unique_id=1777785891]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0, 0)
 material_override = ExtResource("2_3fape")
 
 [node name="circleDoorArea3D" type="Area3D" parent="circleDoorInterrior" index="0" unique_id=1290417685]

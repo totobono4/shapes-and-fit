@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://b2dthbgu683to" path="res://assets/shapes/triangleDoorInterrior.fbx" id="1_0vejh"]
 [ext_resource type="Material" uid="uid://cftsxcsy8mu24" path="res://assets/materials/triangle.tres" id="2_xem4w"]
+[ext_resource type="PackedScene" uid="uid://dvqjqha5stjjq" path="res://assets/prefabs/triangle_door_exterrior.tscn" id="3_xem4w"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vly4d"]
 size = Vector3(1.1098022, 0.22290039, 0.19796753)
@@ -29,4 +30,22 @@ shape = SubResource("BoxShape3D_ug68a")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="triangleDoorInterrior/triangleDoorArea3D" index="2" unique_id=178281718]
 transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -0.27838713, 0.16601269, -0.0017089844)
+shape = SubResource("BoxShape3D_b8xf0")
+
+[node name="triangleDoorExterrior" parent="." index="1" unique_id=1108466342 instance=ExtResource("3_xem4w")]
+transform = Transform3D(2.4, 0, 0, 0, 2.4, 0, 0, 0, 2.4, 0, 0, 0)
+
+[node name="triangleDoorArea3D2" type="Area3D" parent="triangleDoorExterrior" index="1" unique_id=1739524336]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="triangleDoorExterrior/triangleDoorArea3D2" index="0" unique_id=1117013371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.62, -0.003)
+shape = SubResource("BoxShape3D_vly4d")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="triangleDoorExterrior/triangleDoorArea3D2" index="1" unique_id=1656759885]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, 0.59402096, 0.1549703, 0.0008544922)
+shape = SubResource("BoxShape3D_ug68a")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="triangleDoorExterrior/triangleDoorArea3D2" index="2" unique_id=1566421571]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -0.57532185, 0.16601269, -0.0017089844)
 shape = SubResource("BoxShape3D_b8xf0")
