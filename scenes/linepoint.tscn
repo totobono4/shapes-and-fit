@@ -6,6 +6,9 @@
 [sub_resource type="ImmediateMesh" id="ImmediateMesh_4ua50"]
 resource_local_to_scene = true
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_vly4d"]
+size = Vector3(0.060394287, 0.059259415, 0.35656738)
+
 [node name="LinePoint" type="Node3D" unique_id=1555302545 node_paths=PackedStringArray("mesh_instance_3d")]
 script = ExtResource("1_8enun")
 mesh_instance_3d = NodePath("MeshInstance3D")
@@ -13,3 +16,9 @@ mesh_instance_3d = NodePath("MeshInstance3D")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1026824910]
 material_override = ExtResource("2_4ua50")
 mesh = SubResource("ImmediateMesh_4ua50")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1942666390]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1974300394]
+transform = Transform3D(0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0, 1, 0.0003751954, 0.0008555008, 0.17974854)
+shape = SubResource("BoxShape3D_vly4d")

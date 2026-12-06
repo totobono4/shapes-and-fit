@@ -3,7 +3,16 @@
 [ext_resource type="PackedScene" uid="uid://baakhk86r47i0" path="res://assets/shapes/squareDoorInterrior.fbx" id="1_ngc8c"]
 [ext_resource type="Material" uid="uid://caepv6osiyc5j" path="res://assets/materials/square.tres" id="2_wdrkf"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_vly4d"]
+size = Vector3(19.892197, 161.8634, 160.75635)
+
 [node name="squareDoorInterrior" unique_id=1949094329 instance=ExtResource("1_ngc8c")]
 
-[node name="squareDoorInterrior" parent="." index="0" unique_id=1105661442]
+[node name="squareDoorInterrior" parent="." index="0" unique_id=1897231561]
 material_override = ExtResource("2_wdrkf")
+
+[node name="Area3D" type="Area3D" parent="squareDoorInterrior" index="0" unique_id=1960512166]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="squareDoorInterrior/Area3D" index="0" unique_id=1219581632]
+transform = Transform3D(1, 0, 0, 0, 1, 5.3290705e-15, 0, 0, 1, 0.5288315, -0.8396624, -0.66796887)
+shape = SubResource("BoxShape3D_vly4d")
