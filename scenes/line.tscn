@@ -4,3 +4,4 @@
 
 [node name="Line" type="Node3D" unique_id=970054588]
 script = ExtResource("1_pdjlr")
+DOORS_INTERSPACE = 50.0
