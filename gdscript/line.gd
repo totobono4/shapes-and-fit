@@ -1,6 +1,10 @@
 extends Node3D
 
-var line_point : PackedScene = preload("res://scenes/linepoint.tscn")
+@export var line_point : PackedScene
+@export var circle_door_interrior: PackedScene
+@export var square_door_interrior: PackedScene
+@export var triangle_door_interrior: PackedScene
+
 @export var player: Node3D
 
 @export var VARIATION_DEGREE = .01
@@ -8,14 +12,25 @@ var line_point : PackedScene = preload("res://scenes/linepoint.tscn")
 @export var MAX_POSITION_RADIUS = 1.
 @export var LINE_DISTANCE = 5.
 
+@export var DOORS_INTERSPACE = 10.
+
 var line_progress = 1.
 var line_points : Array[Node3D]
 var last_position = Vector2.ZERO
 var variation = Vector2.ZERO
 var next_position = Vector2.ZERO
+var last_door_position = 0.
 
 func _process(_delta: float) -> void:
 	while line_progress < player.position.z + LINE_DISTANCE:
+		if line_progress > last_door_position + DOORS_INTERSPACE:
+			var door : Node3D = [circle_door_interrior, square_door_interrior, triangle_door_interrior].get(randi_range(0,2)).instantiate()
+			door.position.z = line_progress
+			door.position.x = next_position.x
+			door.position.y = next_position.y
+			door.rotate(Vector3.FORWARD, randi_range(0,36) * 10 * PI / 180.)
+			add_child(door)
+			last_door_position = line_progress
 		var new_line_point : Node3D = line_point.instantiate()
 		new_line_point.position.z = line_progress
 		add_child(new_line_point)
