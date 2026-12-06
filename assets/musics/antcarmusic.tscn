@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://m0ickqk7nxgt"]
+
+[ext_resource type="AudioStream" uid="uid://busgf8ro0h3sa" path="res://assets/musics/antcarmusic.wav" id="1_3x7fk"]
+
+[node name="Antcarmusic" type="AudioStreamPlayer" unique_id=1159531857]
+stream = ExtResource("1_3x7fk")
+autoplay = true
