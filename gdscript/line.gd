@@ -26,10 +26,14 @@ var last_position = Vector2.ZERO
 var variation = Vector2.ZERO
 var next_position = Vector2.ZERO
 var last_door_position = 0.
+var doors_positions : Array
 
 var next_palm_tree = PALM_TREE_INTERSPACE
 
 func _process(_delta: float) -> void:
+	if doors_positions and doors_positions[0] and doors_positions[0].get("pos") < player.position.z:
+		doors_positions.pop_front().get("door").queue_free()
+	
 	while line_progress < player.position.z + LINE_DISTANCE:
 		if line_progress > next_palm_tree:
 			next_palm_tree += PALM_TREE_INTERSPACE
@@ -50,6 +54,7 @@ func _process(_delta: float) -> void:
 			add_child(door)
 			last_door_position = line_progress
 			player.doors.append(line_progress)
+			doors_positions.append({ "pos" = line_progress, "door" = door })
 		var new_line_point : Node3D = line_point.instantiate()
 		new_line_point.position.z = line_progress
 		add_child(new_line_point)
