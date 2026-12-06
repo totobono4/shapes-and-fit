@@ -4,8 +4,12 @@ extends Node3D
 @export var circle_door_interrior: PackedScene
 @export var square_door_interrior: PackedScene
 @export var triangle_door_interrior: PackedScene
+@export var palm_tree: PackedScene
 
 @export var player: Node3D
+
+@export var palm_tree_1: Node3D
+@export var palm_tree_2: Node3D
 
 @export var VARIATION_DEGREE = .01
 @export var LINE_LENGTH = .3
@@ -14,6 +18,8 @@ extends Node3D
 
 @export var DOORS_INTERSPACE = 10.
 
+@export var PALM_TREE_INTERSPACE = 20.
+
 var line_progress = 1.
 var line_points : Array[Node3D]
 var last_position = Vector2.ZERO
@@ -21,8 +27,20 @@ var variation = Vector2.ZERO
 var next_position = Vector2.ZERO
 var last_door_position = 0.
 
+var next_palm_tree = PALM_TREE_INTERSPACE
+
 func _process(_delta: float) -> void:
 	while line_progress < player.position.z + LINE_DISTANCE:
+		if line_progress > next_palm_tree:
+			next_palm_tree += PALM_TREE_INTERSPACE
+			var new_palm_tree : Node3D = palm_tree.instantiate()
+			new_palm_tree.position = palm_tree_1.position
+			new_palm_tree.position.z = line_progress
+			add_child(new_palm_tree)
+			new_palm_tree = palm_tree.instantiate()
+			new_palm_tree.position = palm_tree_2.position
+			new_palm_tree.position.z = line_progress
+			add_child(new_palm_tree)
 		if line_progress > last_door_position + DOORS_INTERSPACE:
 			var door : Node3D = [circle_door_interrior, square_door_interrior, triangle_door_interrior].get(randi_range(0,2)).instantiate()
 			door.position.z = line_progress
