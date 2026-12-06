@@ -3,17 +3,24 @@ extends Node
 @export var circle: InputEventAction
 @export var square: InputEventAction
 @export var triangle: InputEventAction
+@export var rotate_plus: InputEventAction
+@export var rotate_minus: InputEventAction
 
 signal moved
 signal circled
 signal squared
 signal triangled
+signal rotated
 
 var last_position = Vector2.ZERO
+var last_rotation = 0.
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 	last_position = get_viewport().get_visible_rect().size / 2.
+
+func _process(_delta: float) -> void:
+	rotated.emit(last_rotation)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
@@ -27,3 +34,14 @@ func _unhandled_input(event: InputEvent) -> void:
 			squared.emit()
 		if event.is_action(triangle.action):
 			triangled.emit()
+	
+	if event.is_action(rotate_plus.action):
+		if event is InputEventJoypadMotion:
+			last_rotation = -event.axis_value
+		else:
+			rotated.emit(1. if event.is_pressed() else 0.)
+	if event.is_action(rotate_minus.action):
+		if event is InputEventJoypadMotion:
+			last_rotation = event.axis_value
+		else:
+			rotated.emit(-1. if event.is_pressed() else 0.)
