@@ -1,0 +1,4 @@
+[gd_resource type="InputEventAction" format=3 uid="uid://c0vkw68kjufaa"]
+
+[resource]
+action = &"square"

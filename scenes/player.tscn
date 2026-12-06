@@ -5,17 +5,22 @@
 [ext_resource type="PackedScene" uid="uid://dxm144pues40a" path="res://assets/prefabs/square.tscn" id="3_qlg0r"]
 [ext_resource type="PackedScene" uid="uid://cdqiuvjbe8jht" path="res://assets/prefabs/triangle.tscn" id="4_tuyoq"]
 
-[node name="Player" type="Node3D" unique_id=1076154008 node_paths=PackedStringArray("transformer")]
+[node name="Player" type="Node3D" unique_id=1076154008 node_paths=PackedStringArray("transformer", "circle", "square", "triangle")]
 script = ExtResource("1_dqkch")
 transformer = NodePath("transformer")
+circle = NodePath("transformer/circle")
+square = NodePath("transformer/square")
+triangle = NodePath("transformer/triangle")
 
 [node name="transformer" type="Node3D" parent="." unique_id=482297511]
 
 [node name="circle" parent="transformer" unique_id=1681864615 instance=ExtResource("2_dqkch")]
 
 [node name="square" parent="transformer" unique_id=2120321423 instance=ExtResource("3_qlg0r")]
+visible = false
 
 [node name="triangle" parent="transformer" unique_id=139222115 instance=ExtResource("4_tuyoq")]
+visible = false
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=900825579]
 transform = Transform3D(-0.9659258, 0.06698731, -0.25000003, 0, 0.9659259, 0.2588191, 0.25881907, 0.25000003, -0.9330127, -2, 1, -3)

@@ -1,6 +1,14 @@
 extends Node
 
+@export var circle: InputEventAction
+@export var square: InputEventAction
+@export var triangle: InputEventAction
+
 signal moved
+signal circled
+signal squared
+signal triangled
+
 var last_position = Vector2.ZERO
 
 func _ready() -> void:
@@ -12,3 +20,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		var new_position = last_position - event.position
 		moved.emit(new_position)
 		last_position = event.position
+	if event.is_pressed():
+		if event.is_action(circle.action):
+			circled.emit()
+		if event.is_action(square.action):
+			squared.emit()
+		if event.is_action(triangle.action):
+			triangled.emit()

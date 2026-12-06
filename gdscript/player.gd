@@ -3,6 +3,10 @@ extends Node3D
 @export var transformer: Node3D
 @export var VELOCITY_FACTOR = .005
 
+@export var circle: Node3D
+@export var square: Node3D
+@export var triangle: Node3D
+
 var speed
 
 func _process(delta: float) -> void:
@@ -11,3 +15,20 @@ func _process(delta: float) -> void:
 func _on_input_manager_moved(velocity) -> void:
 	transformer.position.x += velocity.x * VELOCITY_FACTOR
 	transformer.position.y += velocity.y * VELOCITY_FACTOR
+
+func _on_input_manager_circled() -> void:
+	disable_forms()
+	circle.visible = true
+
+func _on_input_manager_squared() -> void:
+	disable_forms()
+	square.visible = true
+
+func _on_input_manager_triangled() -> void:
+	disable_forms()
+	triangle.visible = true
+
+func disable_forms():
+	circle.visible = false
+	square.visible = false
+	triangle.visible = false

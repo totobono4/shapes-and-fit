@@ -2,12 +2,18 @@
 
 [ext_resource type="PackedScene" uid="uid://dv1q8ei0ljrpe" path="res://scenes/line.tscn" id="1_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://dhljm0e6bync0" path="res://scenes/player.tscn" id="2_lnu2h"]
+[ext_resource type="InputEventAction" uid="uid://c4b4u3jel54im" path="res://resources/circle.tres" id="2_u5sy4"]
+[ext_resource type="InputEventAction" uid="uid://c0vkw68kjufaa" path="res://resources/square.tres" id="3_gee14"]
 [ext_resource type="PackedScene" uid="uid://nyubmy2uo1xv" path="res://assets/materials/world_environment.tscn" id="3_lnu2h"]
+[ext_resource type="InputEventAction" uid="uid://bwc7g3tjxvnvl" path="res://resources/triangle.tres" id="4_0tnpc"]
 [ext_resource type="PackedScene" uid="uid://ducq3ncpdymdf" path="res://scenes/input_manager.tscn" id="4_lbhrr"]
 
 [node name="Game" type="Node3D" unique_id=1259622165]
 
 [node name="InputManager" parent="." unique_id=498597796 instance=ExtResource("4_lbhrr")]
+circle = ExtResource("2_u5sy4")
+square = ExtResource("3_gee14")
+triangle = ExtResource("4_0tnpc")
 
 [node name="Line" parent="." unique_id=970054588 node_paths=PackedStringArray("player") instance=ExtResource("1_yqjtg")]
 player = NodePath("../Player")
@@ -20,4 +26,7 @@ transform = Transform3D(-0.8660253, 0.24999997, -0.43301287, -5.861255e-08, 0.86
 
 [node name="WorldEnvironment" parent="." unique_id=2098993490 instance=ExtResource("3_lnu2h")]
 
+[connection signal="circled" from="InputManager" to="Player" method="_on_input_manager_circled"]
 [connection signal="moved" from="InputManager" to="Player" method="_on_input_manager_moved"]
+[connection signal="squared" from="InputManager" to="Player" method="_on_input_manager_squared"]
+[connection signal="triangled" from="InputManager" to="Player" method="_on_input_manager_triangled"]
