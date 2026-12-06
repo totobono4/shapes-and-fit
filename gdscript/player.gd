@@ -6,9 +6,17 @@ extends Node3D
 @export var square: Node3D
 @export var triangle: Node3D
 
+@export var circle_collision_shape_3d: CollisionShape3D
+@export var square_collision_shape_3d: CollisionShape3D
+@export var triangle_collision_shape_3d: CollisionShape3D
+
 @export var SPEED = 4.
 @export var VELOCITY_FACTOR = .005
-@export var ROTATION_SPEED = .2
+@export var ROTATION_SPEED = 10
+
+func _ready() -> void:
+	disable_forms()
+	_on_input_manager_circled()
 
 func _process(delta: float) -> void:
 	position.z += SPEED * delta
@@ -20,22 +28,28 @@ func _on_input_manager_moved(velocity) -> void:
 func _on_input_manager_circled() -> void:
 	disable_forms()
 	circle.visible = true
+	circle_collision_shape_3d.disabled = false
 
 func _on_input_manager_squared() -> void:
 	disable_forms()
 	square.visible = true
+	square_collision_shape_3d.disabled = false
 
 func _on_input_manager_triangled() -> void:
 	disable_forms()
 	triangle.visible = true
+	triangle_collision_shape_3d.disabled = false
 
 func disable_forms():
 	circle.visible = false
 	square.visible = false
 	triangle.visible = false
+	circle_collision_shape_3d.disabled = true
+	square_collision_shape_3d.disabled = true
+	triangle_collision_shape_3d.disabled = true
 
 func _on_input_manager_rotated(rotation) -> void:
-	transformer.rotate(Vector3.FORWARD, rotation * ROTATION_SPEED)
+	transformer.rotate(Vector3.FORWARD, rotation  * PI / 180. * ROTATION_SPEED)
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
-	print(area)
+	get_tree().reload_current_scene()

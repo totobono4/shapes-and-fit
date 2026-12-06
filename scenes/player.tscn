@@ -6,22 +6,23 @@
 [ext_resource type="PackedScene" uid="uid://cdqiuvjbe8jht" path="res://assets/prefabs/triangle.tscn" id="4_tuyoq"]
 [ext_resource type="PackedScene" uid="uid://m0ickqk7nxgt" path="res://assets/musics/antcarmusic.tscn" id="5_qlg0r"]
 
-[node name="Player" type="Node3D" unique_id=1076154008 node_paths=PackedStringArray("transformer", "circle", "square", "triangle")]
+[node name="Player" type="Node3D" unique_id=1076154008 node_paths=PackedStringArray("transformer", "circle", "square", "triangle", "circle_collision_shape_3d", "square_collision_shape_3d", "triangle_collision_shape_3d")]
 script = ExtResource("1_dqkch")
 transformer = NodePath("transformer")
 circle = NodePath("transformer/circle")
 square = NodePath("transformer/square")
 triangle = NodePath("transformer/triangle")
+circle_collision_shape_3d = NodePath("transformer/circle/circle/Area3D/CollisionShape3D")
+square_collision_shape_3d = NodePath("transformer/square/square/Area3D/CollisionShape3D")
+triangle_collision_shape_3d = NodePath("transformer/triangle/triangle/Area3D/CollisionShape3D")
 
 [node name="transformer" type="Node3D" parent="." unique_id=482297511]
 
 [node name="circle" parent="transformer" unique_id=1681864615 instance=ExtResource("2_dqkch")]
 
 [node name="square" parent="transformer" unique_id=2120321423 instance=ExtResource("3_qlg0r")]
-visible = false
 
 [node name="triangle" parent="transformer" unique_id=139222115 instance=ExtResource("4_tuyoq")]
-visible = false
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=900825579]
 transform = Transform3D(-0.99784935, 0.012037955, -0.06443464, -1.6054937e-08, 0.98299223, 0.18364707, 0.06554949, 0.18325211, -0.9808782, -1.4517654, 1.6533837, -4.3930964)

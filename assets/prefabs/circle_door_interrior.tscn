@@ -10,6 +10,7 @@ radius = 0.79296875
 [node name="circleDoorInterrior" unique_id=462931280 instance=ExtResource("1_0y3vv")]
 
 [node name="circleDoorInterrior" parent="." index="0" unique_id=820936104]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 material_override = ExtResource("2_3fape")
 
 [node name="circleDoorArea3D" type="Area3D" parent="circleDoorInterrior" index="0" unique_id=1290417685]

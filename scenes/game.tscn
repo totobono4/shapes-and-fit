@@ -9,6 +9,10 @@
 [ext_resource type="PackedScene" uid="uid://ducq3ncpdymdf" path="res://scenes/input_manager.tscn" id="4_lbhrr"]
 [ext_resource type="InputEventAction" uid="uid://byfwnn6rfro16" path="res://resources/rotate_plus.tres" id="5_0tnpc"]
 [ext_resource type="InputEventAction" uid="uid://ba8rvgvetgk6k" path="res://resources/rotate_minus.tres" id="6_vtaks"]
+[ext_resource type="PackedScene" uid="uid://boxxbw8jgne0e" path="res://scenes/linepoint.tscn" id="8_kvuet"]
+[ext_resource type="PackedScene" uid="uid://cmv4j10uamvku" path="res://assets/prefabs/square_door_interrior.tscn" id="10_kvpfn"]
+[ext_resource type="PackedScene" uid="uid://bs6xlf4ob81bp" path="res://assets/prefabs/circle_door_interrior.tscn" id="10_vtaks"]
+[ext_resource type="PackedScene" uid="uid://drdv6se8b1vwf" path="res://assets/prefabs/triangle_door_interrior.tscn" id="11_dinhu"]
 
 [node name="Game" type="Node3D" unique_id=1259622165]
 
@@ -20,11 +24,14 @@ rotate_plus = ExtResource("5_0tnpc")
 rotate_minus = ExtResource("6_vtaks")
 
 [node name="Line" parent="." unique_id=970054588 node_paths=PackedStringArray("player") instance=ExtResource("1_yqjtg")]
+line_point = ExtResource("8_kvuet")
+circle_door_interrior = ExtResource("10_vtaks")
+square_door_interrior = ExtResource("10_kvpfn")
+triangle_door_interrior = ExtResource("11_dinhu")
 player = NodePath("../Player")
 LINE_DISTANCE = 100.0
 
 [node name="Player" parent="." unique_id=1076154008 instance=ExtResource("2_lnu2h")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=122431755]
 transform = Transform3D(-0.8660253, 0.24999997, -0.43301287, -5.861255e-08, 0.8660254, 0.49999997, 0.5000001, 0.43301272, -0.74999994, 0, 0, 0)
