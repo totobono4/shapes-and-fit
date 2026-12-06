@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dqvd0yflko2p8"]
+
+[ext_resource type="PackedScene" uid="uid://d7kxcc28aj5u" path="res://assets/shapes/palmTree.fbx" id="1_ma13x"]
+
+[node name="palmTree" unique_id=1999747275 instance=ExtResource("1_ma13x")]
+
+[node name="palmTRee" parent="." index="0" unique_id=1277628986]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.484602, -1.3490806, 1.0297742)
