@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://cmv4j10uamvku" path="res://assets/prefabs/square_door_interrior.tscn" id="10_kvpfn"]
 [ext_resource type="PackedScene" uid="uid://bs6xlf4ob81bp" path="res://assets/prefabs/circle_door_interrior.tscn" id="10_vtaks"]
 [ext_resource type="PackedScene" uid="uid://drdv6se8b1vwf" path="res://assets/prefabs/triangle_door_interrior.tscn" id="11_dinhu"]
+[ext_resource type="PackedScene" uid="uid://dqvd0yflko2p8" path="res://assets/prefabs/palm_tree.tscn" id="14_trtic"]
 
 [node name="Game" type="Node3D" unique_id=1259622165]
 
@@ -23,12 +24,15 @@ triangle = ExtResource("4_0tnpc")
 rotate_plus = ExtResource("5_0tnpc")
 rotate_minus = ExtResource("6_vtaks")
 
-[node name="Line" parent="." unique_id=970054588 node_paths=PackedStringArray("player") instance=ExtResource("1_yqjtg")]
+[node name="Line" parent="." unique_id=970054588 node_paths=PackedStringArray("player", "palm_tree_1", "palm_tree_2") instance=ExtResource("1_yqjtg")]
 line_point = ExtResource("8_kvuet")
 circle_door_interrior = ExtResource("10_vtaks")
 square_door_interrior = ExtResource("10_kvpfn")
 triangle_door_interrior = ExtResource("11_dinhu")
+palm_tree = ExtResource("14_trtic")
 player = NodePath("../Player")
+palm_tree_1 = NodePath("../palmTree1")
+palm_tree_2 = NodePath("../palmTree2")
 LINE_DISTANCE = 100.0
 
 [node name="Player" parent="." unique_id=1076154008 instance=ExtResource("2_lnu2h")]
@@ -38,6 +42,12 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 transform = Transform3D(-0.8660253, 0.24999997, -0.43301287, -5.861255e-08, 0.8660254, 0.49999997, 0.5000001, 0.43301272, -0.74999994, 0, 0, 0)
 
 [node name="WorldEnvironment" parent="." unique_id=2098993490 instance=ExtResource("3_lnu2h")]
+
+[node name="palmTree1" parent="." unique_id=1999747275 instance=ExtResource("14_trtic")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -3, 0)
+
+[node name="palmTree2" parent="." unique_id=1410057044 instance=ExtResource("14_trtic")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, -3, 0)
 
 [connection signal="circled" from="InputManager" to="Player" method="_on_input_manager_circled"]
 [connection signal="moved" from="InputManager" to="Player" method="_on_input_manager_moved"]
