@@ -17,13 +17,14 @@ var last_rotation = 0.
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
-	last_position = get_viewport().get_visible_rect().size / 2.
 
 func _process(_delta: float) -> void:
 	rotated.emit(last_rotation)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
+		if last_position == Vector2.ZERO:
+			last_position = event.position
 		var new_position = last_position - event.position
 		moved.emit(new_position)
 		last_position = event.position
